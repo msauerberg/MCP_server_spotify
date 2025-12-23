@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Virtual environments
+.venv/
+
+# Cache directories
+.cache/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# OS-specific files
+.DS_Store
+Thumbs.db
